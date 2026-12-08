@@ -1,0 +1,64 @@
+
+/* Cartão da prenda */
+.gift-card {
+  background-color: #c6283d;
+  border: 1px solid #941c2d;
+  border-radius: 12px;
+  overflow: hidden;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Efeito ao passar o rato */
+.gift-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Título */
+.gift-card__title {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+/* Informação */
+.gift-card__info {
+  color: white;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+/* Botão de detalhes */
+.gift-card .gift-card__link,
+.gift-card .gift-card__link:visited {
+  background-color: #174a36 !important;
+  color: white !important;
+  border: 2px solid #174a36 !important;
+  font-weight: bold;
+  border-radius: 7px;
+  padding: 10px;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Ao passar o rato */
+.gift-card .gift-card__link:hover {
+  background-color: #103626 !important;
+  border-color: #103626 !important;
+  color: white !important;
+}
+
+/* Ao clicar ou manter o foco */
+.gift-card .gift-card__link:active,
+.gift-card .gift-card__link:focus,
+.gift-card .gift-card__link:focus-visible {
+  background-color: #286b4e !important;
+  color: white !important;
+  border: 2px solid #c6283d !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(198, 40, 61, 0.25) !important;
+}

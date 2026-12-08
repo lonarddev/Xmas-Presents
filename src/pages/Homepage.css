@@ -1,0 +1,34 @@
+/* Área principal da Homepage */
+.homepage {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  padding: 30px 20px;
+}
+
+/* Título */
+.homepage__title {
+  font-size: 32px;
+  margin: 0;
+}
+
+/* Links das páginas */
+.homepage__links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.homepage__links a {
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.homepage__links a:hover {
+  text-decoration: underline;
+}

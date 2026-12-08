@@ -1,0 +1,143 @@
+
+/* Área principal */
+.gift-detail {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Cabeçalho */
+.gift-detail__header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.gift-detail__title {
+  display: inline-block;
+  background-color: #174a36;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  padding: 15px 25px;
+  font-size: 38px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Alternância das letras */
+.gift-detail__title span:nth-child(odd) {
+  color: #ffffff;
+}
+
+.gift-detail__title span:nth-child(even) {
+  color: #ef3340;
+}
+
+.gift-detail__eyebrow {
+  color: #c6283d;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Cartão principal */
+.gift-detail__card {
+  background-color: #c6283d;
+  color: white;
+  border: 2px solid #941c2d;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Título do cartão */
+.gift-detail__card-header {
+  background-color: #174a36;
+  padding: 25px;
+  text-align: center;
+}
+
+.gift-detail__card-header h2 {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Informação */
+.gift-detail__card-body {
+  padding: 25px;
+}
+
+.gift-detail__field {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.gift-detail__field span,
+.gift-detail__description span {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.gift-detail__field strong {
+  text-align: right;
+}
+
+/* Descrição */
+.gift-detail__description {
+  padding: 20px 0;
+}
+
+.gift-detail__description p {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* Botão */
+.gift-detail__button {
+  display: block;
+  background-color: #174a36;
+  color: white;
+  border: 2px solid #174a36;
+  border-radius: 7px;
+  padding: 12px 20px;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  margin-top: 20px;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.gift-detail__button:hover {
+  background-color: #103626;
+  border-color: #103626;
+  color: white;
+}
+
+/* Mensagens de erro */
+.gift-detail__message {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #c6283d;
+  color: white;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.gift-detail__message h2 {
+  color: white;
+}
+
+/* Ecrãs pequenos */
+@media (max-width: 576px) {
+  .gift-detail__title {
+    font-size: 30px;
+    padding: 12px 15px;
+  }
+}

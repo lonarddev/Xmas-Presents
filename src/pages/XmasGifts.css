@@ -1,0 +1,108 @@
+
+/* Área principal */
+.xmas-gifts {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: left;
+}
+
+/* Cabeçalho */
+.xmas-gifts__header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.xmas-gifts__eyebrow {
+  color: #c6283d;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* Título */
+.xmas-gifts__title {
+  display: inline-block;
+  background-color: #174a36;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  padding: 15px 25px;
+  font-size: 42px;
+  font-weight: bold;
+  margin: 0 0 15px;
+}
+
+/* Alternância das letras */
+.xmas-gifts__title span:nth-child(odd) {
+  color: #ffffff;
+}
+
+.xmas-gifts__title span:nth-child(even) {
+  color: #ef3340;
+}
+
+.xmas-gifts__intro {
+  color: #ffffff;
+  font-size: 16px;
+}
+
+/* Botões dos responsáveis */
+.xmas-gifts__tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.xmas-gifts__tab {
+  background-color: #c6283d;
+  color: white;
+  border: 2px solid #c6283d;
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.xmas-gifts__tab:hover {
+  background-color: #a51d30;
+  border-color: #a51d30;
+  transform: translateY(-2px);
+}
+
+/* Botão ativo */
+.xmas-gifts__tab.is-active {
+  background-color: #174a36;
+  border-color: #174a36;
+  color: white;
+  box-shadow: 0 0 0 2px #c6283d;
+  transform: translateY(-2px);
+}
+
+/* Mensagens */
+.xmas-gifts__message {
+  text-align: center;
+  color: white;
+  background-color: #c6283d;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 20px 0;
+}
+
+/* Ecrãs pequenos */
+@media (max-width: 576px) {
+  .xmas-gifts {
+    padding: 25px 15px;
+  }
+
+  .xmas-gifts__title {
+    font-size: 30px;
+    padding: 12px 15px;
+    line-height: 1.2;
+  }
+}
