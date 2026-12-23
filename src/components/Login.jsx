@@ -6,10 +6,10 @@ import "./CourseGoal.css";
 export default function Login() {
   const [isActive, setIsActive] = useState(false);
 
-  function Login(message) {
-    alert('Olá Leonardo')
-    setHello(message);
-  }
+  // function Login(message) {
+  //   alert('Olá Leonardo')
+  //   setHello(message);
+  // }
 
   return (
     <div>
